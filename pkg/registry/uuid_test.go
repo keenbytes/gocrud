@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"go.miko.gs/gocrud"
 	"github.com/google/uuid"
+	"go.miko.gs/gocrud"
 )
 
 type Issue struct {

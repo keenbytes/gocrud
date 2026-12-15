@@ -1,7 +1,9 @@
 name: vulncheck
 
 # Checks the code and the dependencies for known vulnerabilities, see scripts/vulncheck.sh, also every week, as new
-# vulnerabilities are found in the dependencies without any change of the code.
+# vulnerabilities are found in the dependencies without any change of the code. It uses the latest stable Go, not
+# the minimum version in go.mod, as govulncheck reports the vulnerabilities of the standard library in use and these
+# are fixed only in newer patch releases.
 on:
   push:
     branches: [main]
@@ -20,5 +22,6 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-go@v7
         with:
-          go-version-file: go.mod
+          go-version: stable
+          check-latest: true
       - run: ./scripts/vulncheck.sh

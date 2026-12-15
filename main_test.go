@@ -7,10 +7,10 @@ import (
 	"os"
 	"testing"
 
-	"go.miko.gs/gocrud/internal/fixtures"
-	"go.miko.gs/gocrud/pkg/gocrudtest"
 	_ "github.com/jackc/pgx/v5/stdlib"
 	_ "github.com/lib/pq"
+	"go.miko.gs/gocrud/internal/fixtures"
+	"go.miko.gs/gocrud/pkg/gocrudtest"
 	_ "modernc.org/sqlite"
 )
 

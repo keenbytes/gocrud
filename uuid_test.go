@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"go.miko.gs/gocrud/pkg/sqlfilters"
 	"github.com/google/uuid"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 type Ticket struct {
