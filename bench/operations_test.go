@@ -9,8 +9,8 @@ import (
 	"testing"
 	"time"
 
-	"git.miko.gs/gocrud"
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 type Customer struct {

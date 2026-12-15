@@ -376,7 +376,7 @@ type UpdateMultipleOptions struct {
 
 ## Filters
 
-`Get`, `GetCount`, `UpdateMultiple` and `DeleteMultiple` select the rows with the `Filters` option, a `sqlfilters.Filter` from the package `git.miko.gs/gocrud/pkg/sqlfilters`. A filter is one of:
+`Get`, `GetCount`, `UpdateMultiple` and `DeleteMultiple` select the rows with the `Filters` option, a `sqlfilters.Filter` from the package `go.miko.gs/gocrud/pkg/sqlfilters`. A filter is one of:
 
 | Filter | Matches the rows for which |
 |---|---|

@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"git.miko.gs/gocrud/internal/fixtures"
+	"go.miko.gs/gocrud/internal/fixtures"
 )
 
 func TestObjSetIDValue(t *testing.T) {

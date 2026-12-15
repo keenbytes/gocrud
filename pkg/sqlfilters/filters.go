@@ -5,7 +5,7 @@ import (
 	"math"
 	"reflect"
 
-	"git.miko.gs/gocrud/internal/structinfo"
+	"go.miko.gs/gocrud/internal/structinfo"
 )
 
 type Filters map[string]OpVal

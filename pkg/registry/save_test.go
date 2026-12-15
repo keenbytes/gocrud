@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"git.miko.gs/gocrud/internal/fixtures"
+	"go.miko.gs/gocrud/internal/fixtures"
 )
 
 func TestSave(t *testing.T) {

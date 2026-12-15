@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"reflect"
 
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 type deleteByIDQueryBuilder interface {

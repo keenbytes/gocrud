@@ -7,7 +7,7 @@ import (
 	"sync"
 	"testing"
 
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 type ConcCustomer struct {

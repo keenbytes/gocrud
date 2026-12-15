@@ -1,4 +1,4 @@
-module git.miko.gs/gocrud
+module go.miko.gs/gocrud
 
 go 1.26.0
 

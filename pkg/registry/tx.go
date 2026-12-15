@@ -4,7 +4,7 @@ import (
 	"context"
 	"database/sql"
 
-	"git.miko.gs/gocrud"
+	"go.miko.gs/gocrud"
 )
 
 // WithTx returns a copy of the registry that runs all its queries in the tx transaction.

@@ -15,10 +15,10 @@ import (
 	"go.opentelemetry.io/otel/semconv/v1.43.0/dbconv"
 	"go.opentelemetry.io/otel/trace"
 
-	"git.miko.gs/gocrud"
+	"go.miko.gs/gocrud"
 )
 
-const scope = "git.miko.gs/gocrud/otelhook"
+const scope = "go.miko.gs/gocrud/otelhook"
 
 // ErrDialect is returned by New for a dialect other than the dialects of gocrud.
 var ErrDialect = errors.New("unknown dialect")

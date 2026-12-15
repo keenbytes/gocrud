@@ -6,8 +6,8 @@ import (
 	"testing"
 	"time"
 
-	"git.miko.gs/gocrud/internal/structinfo"
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud/internal/structinfo"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 type Article struct {

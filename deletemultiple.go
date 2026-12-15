@@ -4,7 +4,7 @@ import (
 	"context"
 	"reflect"
 
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 type DeleteMultipleOptions struct {

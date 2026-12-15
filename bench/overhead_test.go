@@ -3,7 +3,7 @@ package bench
 import (
 	"testing"
 
-	"git.miko.gs/gocrud"
+	"go.miko.gs/gocrud"
 )
 
 // BenchmarkOverhead runs the operations on a fake database that answers at once, so that it shows the work of gocrud

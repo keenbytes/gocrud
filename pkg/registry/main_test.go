@@ -8,11 +8,11 @@ import (
 	"reflect"
 	"testing"
 
+	"go.miko.gs/gocrud"
+	"go.miko.gs/gocrud/internal/fixtures"
+	"go.miko.gs/gocrud/pkg/gocrudtest"
 	_ "github.com/jackc/pgx/v5/stdlib"
 	_ "github.com/lib/pq"
-	"git.miko.gs/gocrud"
-	"git.miko.gs/gocrud/internal/fixtures"
-	"git.miko.gs/gocrud/pkg/gocrudtest"
 )
 
 var testUser = "testuser"

@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 func preOrderIDs(t *testing.T, crud *CRUD, filter sqlfilters.Filter, convert bool) []uint64 {

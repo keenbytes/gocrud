@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 type AggCustomer struct {

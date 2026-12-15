@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 	"golang.org/x/crypto/bcrypt"
 )
 

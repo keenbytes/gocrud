@@ -6,8 +6,8 @@ import (
 	"regexp"
 	"strings"
 
-	"git.miko.gs/gocrud/internal/dialect"
-	"git.miko.gs/gocrud/internal/structinfo"
+	"go.miko.gs/gocrud/internal/dialect"
+	"go.miko.gs/gocrud/internal/structinfo"
 )
 
 // The interfaces of the structs that build their own statements, with the table name prefix.

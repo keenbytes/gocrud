@@ -5,7 +5,7 @@ import (
 	"errors"
 	"log/slog"
 
-	"git.miko.gs/gocrud"
+	"go.miko.gs/gocrud"
 )
 
 // ListOptions are the options of List.

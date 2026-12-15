@@ -8,9 +8,9 @@ import (
 	"slices"
 	"strings"
 
-	"git.miko.gs/gocrud/internal/sqlbuilder"
-	"git.miko.gs/gocrud/internal/structinfo"
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud/internal/sqlbuilder"
+	"go.miko.gs/gocrud/internal/structinfo"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 // prepareFilters returns a filter ready for a query of obj: with the values converted from strings when convert is

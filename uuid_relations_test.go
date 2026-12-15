@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 	"github.com/google/uuid"
-	"git.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 type UAuthor struct {

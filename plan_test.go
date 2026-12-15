@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"git.miko.gs/gocrud/internal/structinfo"
+	"go.miko.gs/gocrud/internal/structinfo"
 )
 
 func mustPlanMigration(t *testing.T, crud *CRUD, obj any) *Migration {

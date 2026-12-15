@@ -8,7 +8,7 @@ import (
 	"slices"
 	"time"
 
-	"git.miko.gs/gocrud/internal/sqlbuilder"
+	"go.miko.gs/gocrud/internal/sqlbuilder"
 )
 
 type InsertMultipleOptions struct {

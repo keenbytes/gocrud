@@ -4,7 +4,7 @@ import (
 	"os"
 	"testing"
 
-	"git.miko.gs/gocrud/pkg/gocrudtest"
+	"go.miko.gs/gocrud/pkg/gocrudtest"
 )
 
 func TestMain(m *testing.M) {

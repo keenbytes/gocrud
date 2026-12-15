@@ -5,7 +5,7 @@ import (
 	"context"
 	"testing"
 
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 // countComparisons replaces compareHashAndPassword with a function that counts the comparisons with the dummy hash and

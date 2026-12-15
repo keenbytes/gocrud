@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"git.miko.gs/gocrud"
+	"go.miko.gs/gocrud"
 )
 
 type query struct {

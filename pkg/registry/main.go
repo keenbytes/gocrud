@@ -9,8 +9,8 @@ import (
 	"sort"
 	"strings"
 
-	"git.miko.gs/gocrud"
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 var (

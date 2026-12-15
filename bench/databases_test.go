@@ -7,8 +7,8 @@ import (
 	"sync"
 	"testing"
 
+	"go.miko.gs/gocrud"
 	_ "github.com/lib/pq"
-	"git.miko.gs/gocrud"
 	_ "modernc.org/sqlite"
 )
 

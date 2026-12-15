@@ -3,7 +3,7 @@ package registry
 import (
 	"errors"
 
-	"git.miko.gs/gocrud"
+	"go.miko.gs/gocrud"
 )
 
 // ErrNotFound is the same error as gocrud.ErrNotFound, so that errors.Is works with either of them.

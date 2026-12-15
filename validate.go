@@ -8,9 +8,9 @@ import (
 	"strings"
 	"sync"
 
+	"go.miko.gs/gocrud/internal/structinfo"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 	"github.com/go-playground/validator/v10"
-	"git.miko.gs/gocrud/internal/structinfo"
-	"git.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 const (

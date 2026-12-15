@@ -6,8 +6,8 @@ import (
 	"reflect"
 	"testing"
 
-	"git.miko.gs/gocrud"
-	"git.miko.gs/gocrud/internal/fixtures"
+	"go.miko.gs/gocrud"
+	"go.miko.gs/gocrud/internal/fixtures"
 )
 
 func TestList_After(t *testing.T) {

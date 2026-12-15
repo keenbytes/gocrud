@@ -4,7 +4,7 @@ import (
 	"context"
 	"log/slog"
 
-	"git.miko.gs/gocrud"
+	"go.miko.gs/gocrud"
 )
 
 // Delete deletes the record with the id, of the types that Read accepts.

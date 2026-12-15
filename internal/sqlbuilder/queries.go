@@ -6,8 +6,8 @@ import (
 	"sort"
 	"strings"
 
-	"git.miko.gs/gocrud/internal/sqlbuilder/where"
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud/internal/sqlbuilder/where"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 // The queries of a struct that depend on filters, orders and values, e.g. SELECT ... WHERE. The values of their

@@ -4,7 +4,7 @@ import (
 	"context"
 	"strings"
 
-	"git.miko.gs/gocrud/internal/sqlbuilder"
+	"go.miko.gs/gocrud/internal/sqlbuilder"
 )
 
 // CreateTable creates a database table for the specified object, along with any

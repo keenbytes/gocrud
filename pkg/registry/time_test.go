@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"git.miko.gs/gocrud"
+	"go.miko.gs/gocrud"
 )
 
 type Event struct {

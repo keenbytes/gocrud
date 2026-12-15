@@ -9,8 +9,8 @@ import (
 	"strings"
 	"testing"
 
-	"git.miko.gs/gocrud"
-	"git.miko.gs/gocrud/internal/fixtures"
+	"go.miko.gs/gocrud"
+	"go.miko.gs/gocrud/internal/fixtures"
 )
 
 func TestList_WithFilters(t *testing.T) {

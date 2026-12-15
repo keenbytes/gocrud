@@ -7,7 +7,7 @@ import (
 	"strconv"
 	"testing"
 
-	"git.miko.gs/gocrud"
+	"go.miko.gs/gocrud"
 )
 
 type PasswordStruct struct {

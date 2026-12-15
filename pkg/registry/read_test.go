@@ -5,8 +5,8 @@ import (
 	"errors"
 	"testing"
 
-	"git.miko.gs/gocrud"
-	"git.miko.gs/gocrud/internal/fixtures"
+	"go.miko.gs/gocrud"
+	"go.miko.gs/gocrud/internal/fixtures"
 )
 
 func TestRead(t *testing.T) {

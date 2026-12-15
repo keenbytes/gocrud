@@ -3,7 +3,7 @@ package gocrud
 import (
 	"context"
 
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 type GetCountOptions struct {

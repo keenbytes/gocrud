@@ -9,9 +9,9 @@ import (
 	"sync"
 	"testing"
 
-	"git.miko.gs/gocrud"
-	"git.miko.gs/gocrud/internal/fixtures"
-	"git.miko.gs/gocrud/pkg/gocrudtest"
+	"go.miko.gs/gocrud"
+	"go.miko.gs/gocrud/internal/fixtures"
+	"go.miko.gs/gocrud/pkg/gocrudtest"
 )
 
 // recordingHandler records the levels and messages of the logs.
@@ -50,7 +50,7 @@ func TestWithLogger(t *testing.T) {
 	recreateTestStructTable()
 	handler := &recordingHandler{}
 	svc := testService.WithLogger(slog.New(handler))
-	const service = "git.miko.gs/gocrud/pkg/registry.CRUD."
+	const service = "go.miko.gs/gocrud/pkg/registry.CRUD."
 
 	for name, test := range map[string]struct {
 		run  func(svc *CRUD) error

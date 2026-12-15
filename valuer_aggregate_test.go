@@ -9,8 +9,8 @@ import (
 
 	"github.com/google/uuid"
 
-	"git.miko.gs/gocrud/internal/dialect"
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud/internal/dialect"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 type PaymentTotals struct {

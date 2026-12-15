@@ -6,8 +6,8 @@ import (
 	"reflect"
 	"testing"
 
-	"git.miko.gs/gocrud/internal/fixtures"
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud/internal/fixtures"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 func TestPasswordFieldsFor(t *testing.T) {

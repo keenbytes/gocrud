@@ -5,9 +5,9 @@ import (
 	"errors"
 	"testing"
 
-	"git.miko.gs/gocrud/internal/sqlbuilder"
-	"git.miko.gs/gocrud/internal/structinfo"
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud/internal/sqlbuilder"
+	"go.miko.gs/gocrud/internal/structinfo"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 type StructWithoutID struct {

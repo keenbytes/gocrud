@@ -7,9 +7,9 @@ import (
 	"reflect"
 	"time"
 
+	"go.miko.gs/gocrud/internal/sqlbuilder"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 	"github.com/google/uuid"
-	"git.miko.gs/gocrud/internal/sqlbuilder"
-	"git.miko.gs/gocrud/pkg/sqlfilters"
 	"golang.org/x/crypto/bcrypt"
 )
 

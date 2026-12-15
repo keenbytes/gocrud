@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 // HookNote uses its own queries for a soft delete: deleted notes are hidden instead of removed.

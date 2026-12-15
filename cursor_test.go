@@ -12,7 +12,7 @@ import (
 
 	"github.com/google/uuid"
 
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 type PagedPost struct {

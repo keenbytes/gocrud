@@ -6,7 +6,7 @@ Create a new module and get the packages:
 
 ```sh
 go mod init demo
-go get git.miko.gs/gocrud modernc.org/sqlite
+go get go.miko.gs/gocrud modernc.org/sqlite
 ```
 
 Then put the code from the sections below, in order, in `main.go`, and run it with `go run .`.
@@ -24,8 +24,8 @@ import (
 	"log"
 	"time"
 
-	"git.miko.gs/gocrud"
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 	_ "modernc.org/sqlite"
 )
 

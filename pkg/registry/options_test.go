@@ -5,7 +5,7 @@ import (
 	"strings"
 	"testing"
 
-	"git.miko.gs/gocrud"
+	"go.miko.gs/gocrud"
 )
 
 func TestNew_Options(t *testing.T) {

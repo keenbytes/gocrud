@@ -7,7 +7,7 @@ import (
 	"regexp"
 	"strings"
 
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 // regexpFieldInRaw matches a field in a raw filter, e.g. .Name, but not a column of a table, e.g. t1.name, or a number.

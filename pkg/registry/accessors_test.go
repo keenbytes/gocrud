@@ -6,9 +6,9 @@ import (
 	"sort"
 	"testing"
 
-	"git.miko.gs/gocrud"
-	"git.miko.gs/gocrud/internal/fixtures"
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud"
+	"go.miko.gs/gocrud/internal/fixtures"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 func TestCRUD_Accessors(t *testing.T) {

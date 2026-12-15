@@ -42,7 +42,7 @@ type Options struct {
 
 ```go
 import (
-    "git.miko.gs/gocrud"
+    "go.miko.gs/gocrud"
     _ "github.com/lib/pq"
 )
 
@@ -62,7 +62,7 @@ The pgx driver works in the same way, with its name in `sql.Open`:
 
 ```go
 import (
-    "git.miko.gs/gocrud"
+    "go.miko.gs/gocrud"
     _ "github.com/jackc/pgx/v5/stdlib"
 )
 
@@ -78,7 +78,7 @@ gocrud does not depend on a driver: it recognizes the errors of both, e.g. a [`U
 
 ```go
 import (
-    "git.miko.gs/gocrud"
+    "go.miko.gs/gocrud"
     _ "modernc.org/sqlite"
 )
 
@@ -148,10 +148,10 @@ crudInstance := gocrud.New(db, gocrud.Options{
 
 ### OpenTelemetry
 
-The module `git.miko.gs/gocrud/otelhook` is a hook for [OpenTelemetry](https://opentelemetry.io/docs/languages/go/), by its [semantic conventions of databases](https://opentelemetry.io/docs/specs/semconv/database/). It is a module of its own, so that gocrud does not depend on OpenTelemetry:
+The module `go.miko.gs/gocrud/otelhook` is a hook for [OpenTelemetry](https://opentelemetry.io/docs/languages/go/), by its [semantic conventions of databases](https://opentelemetry.io/docs/specs/semconv/database/). It is a module of its own, so that gocrud does not depend on OpenTelemetry:
 
 ```go
-import "git.miko.gs/gocrud/otelhook"
+import "go.miko.gs/gocrud/otelhook"
 
 hook, err := otelhook.New(otelhook.Options{Dialect: gocrud.DialectPostgres})
 crudInstance := gocrud.New(db, gocrud.Options{Dialect: gocrud.DialectPostgres, QueryHook: hook})

@@ -4,7 +4,7 @@ import (
 	"context"
 	"errors"
 
-	"git.miko.gs/gocrud"
+	"go.miko.gs/gocrud"
 )
 
 // Save saves obj in the database. userID is stored in the ModifiedBy and CreatedBy fields, when obj has them: a

@@ -8,9 +8,9 @@ import (
 	"sort"
 	"strings"
 
-	"git.miko.gs/gocrud/internal/sqlbuilder"
-	"git.miko.gs/gocrud/internal/structinfo"
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud/internal/sqlbuilder"
+	"go.miko.gs/gocrud/internal/structinfo"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 // ErrPreload is returned when a name in the Preload option is not a relation field of the struct.

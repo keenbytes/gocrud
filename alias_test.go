@@ -5,7 +5,7 @@ import (
 	"reflect"
 	"testing"
 
-	"git.miko.gs/gocrud/pkg/sqlfilters"
+	"go.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 type AliasProduct struct {

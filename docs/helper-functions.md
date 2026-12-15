@@ -16,7 +16,7 @@ The constant `IDField` is `"ID"`, the name of the ID field.
 
 ## Filters
 
-In package `git.miko.gs/gocrud/pkg/sqlfilters`.
+In package `go.miko.gs/gocrud/pkg/sqlfilters`.
 
 | Function | Description |
 |---|---|
