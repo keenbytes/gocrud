@@ -6,9 +6,9 @@ import (
 	"maps"
 	"reflect"
 
-	"github.com/mikogs/gocrud/internal/sqlbuilder"
-	"github.com/mikogs/gocrud/internal/structinfo"
-	"github.com/mikogs/gocrud/pkg/sqlfilters"
+	"git.miko.gs/gocrud/internal/sqlbuilder"
+	"git.miko.gs/gocrud/internal/structinfo"
+	"git.miko.gs/gocrud/pkg/sqlfilters"
 	"golang.org/x/crypto/bcrypt"
 )
 

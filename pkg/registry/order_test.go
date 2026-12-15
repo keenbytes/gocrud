@@ -6,7 +6,7 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/mikogs/gocrud"
+	"git.miko.gs/gocrud"
 )
 
 type SvcCustomer struct {

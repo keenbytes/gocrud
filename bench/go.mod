@@ -1,4 +1,4 @@
-module github.com/mikogs/gocrud/bench
+module git.miko.gs/gocrud/bench
 
 go 1.26.0
 
@@ -6,7 +6,7 @@ toolchain go1.26.10
 
 require (
 	github.com/lib/pq v1.12.3
-	github.com/mikogs/gocrud v0.0.0
+	git.miko.gs/gocrud v0.0.0
 	modernc.org/sqlite v1.61.0
 )
 
@@ -31,4 +31,4 @@ require (
 	modernc.org/memory v1.12.1 // indirect
 )
 
-replace github.com/mikogs/gocrud => ../
+replace git.miko.gs/gocrud => ../

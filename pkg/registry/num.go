@@ -5,7 +5,7 @@ import (
 	"errors"
 	"log/slog"
 
-	"github.com/mikogs/gocrud"
+	"git.miko.gs/gocrud"
 )
 
 func (c *CRUD) Num(ctx context.Context, key string, filters Filters) (uint64, error) {

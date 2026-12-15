@@ -15,7 +15,7 @@ import (
 	"go.opentelemetry.io/otel/trace"
 	_ "modernc.org/sqlite"
 
-	"github.com/mikogs/gocrud"
+	"git.miko.gs/gocrud"
 )
 
 type Note struct {

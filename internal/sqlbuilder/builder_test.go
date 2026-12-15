@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mikogs/gocrud/internal/structinfo"
-	"github.com/mikogs/gocrud/pkg/sqlfilters"
+	"git.miko.gs/gocrud/internal/structinfo"
+	"git.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 type TestStruct struct {

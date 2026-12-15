@@ -10,11 +10,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mikogs/gocrud/internal/dialect"
-	"github.com/mikogs/gocrud/internal/sqlbuilder"
-	"github.com/mikogs/gocrud/internal/sqlbuilder/where"
-	"github.com/mikogs/gocrud/internal/structinfo"
-	"github.com/mikogs/gocrud/pkg/sqlfilters"
+	"git.miko.gs/gocrud/internal/dialect"
+	"git.miko.gs/gocrud/internal/sqlbuilder"
+	"git.miko.gs/gocrud/internal/sqlbuilder/where"
+	"git.miko.gs/gocrud/internal/structinfo"
+	"git.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 // ErrAggregate is matched by the error of Aggregate with a result struct or options that cannot be used.

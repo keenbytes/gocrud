@@ -7,8 +7,8 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/mikogs/gocrud/internal/sqlbuilder/where"
-	"github.com/mikogs/gocrud/internal/structinfo"
+	"git.miko.gs/gocrud/internal/sqlbuilder/where"
+	"git.miko.gs/gocrud/internal/structinfo"
 )
 
 // CRUDError is the error of most operations. Op describes the step that failed, e.g. "database query row", for the

@@ -3,7 +3,7 @@ package gocrud
 import (
 	"reflect"
 
-	"github.com/mikogs/gocrud/internal/sqlbuilder"
+	"git.miko.gs/gocrud/internal/sqlbuilder"
 )
 
 func (c *CRUD) builder(obj any) (*sqlbuilder.Builder, error) {

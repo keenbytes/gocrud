@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"strings"
 
-	"github.com/mikogs/gocrud/internal/structinfo"
+	"git.miko.gs/gocrud/internal/structinfo"
 )
 
 // Column describes a database column of a struct field.

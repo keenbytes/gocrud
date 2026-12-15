@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mikogs/gocrud/pkg/sqlfilters"
+	"git.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 func customerIDs(t *testing.T, crud *CRUD, filter sqlfilters.Filter) []uint64 {

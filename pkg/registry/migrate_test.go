@@ -4,7 +4,7 @@ import (
 	"context"
 	"testing"
 
-	"github.com/mikogs/gocrud"
+	"git.miko.gs/gocrud"
 )
 
 type Customer struct {

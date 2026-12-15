@@ -4,8 +4,8 @@ import (
 	"context"
 	"testing"
 
-	"github.com/mikogs/gocrud"
-	"github.com/mikogs/gocrud/internal/fixtures"
+	"git.miko.gs/gocrud"
+	"git.miko.gs/gocrud/internal/fixtures"
 )
 
 func TestNum(t *testing.T) {

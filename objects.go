@@ -10,8 +10,8 @@ import (
 
 	"github.com/google/uuid"
 
-	"github.com/mikogs/gocrud/internal/sqlbuilder"
-	"github.com/mikogs/gocrud/internal/structinfo"
+	"git.miko.gs/gocrud/internal/sqlbuilder"
+	"git.miko.gs/gocrud/internal/structinfo"
 )
 
 // objFieldPointers returns pointers to the fields of obj at indexes, in the same order, e.g. for Scan and the values of

@@ -7,8 +7,8 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/mikogs/gocrud/internal/fixtures"
-	"github.com/mikogs/gocrud/pkg/sqlfilters"
+	"git.miko.gs/gocrud/internal/fixtures"
+	"git.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 type Product struct {

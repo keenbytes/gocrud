@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mikogs/gocrud/internal/fixtures"
+	"git.miko.gs/gocrud/internal/fixtures"
 )
 
 func loadTestStruct(t *testing.T, crud *CRUD, id uint64) *fixtures.TestStruct {

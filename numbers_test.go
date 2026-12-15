@@ -5,7 +5,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/mikogs/gocrud/pkg/sqlfilters"
+	"git.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 type NumberRanges struct {

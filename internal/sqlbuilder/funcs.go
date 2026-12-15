@@ -9,7 +9,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mikogs/gocrud/internal/structinfo"
+	"git.miko.gs/gocrud/internal/structinfo"
 )
 
 var intRegex = regexp.MustCompile(`^-?\d+$`)

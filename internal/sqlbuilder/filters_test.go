@@ -6,8 +6,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/mikogs/gocrud/internal/sqlbuilder/where"
-	"github.com/mikogs/gocrud/pkg/sqlfilters"
+	"git.miko.gs/gocrud/internal/sqlbuilder/where"
+	"git.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 var regexpPostgresPlaceholder = regexp.MustCompile(`\$[0-9]+`)

@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mikogs/gocrud/pkg/sqlfilters"
+	"git.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 type Shipment struct {

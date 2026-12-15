@@ -3,7 +3,7 @@ package sqlbuilder
 import (
 	"reflect"
 
-	"github.com/mikogs/gocrud/internal/dialect"
+	"git.miko.gs/gocrud/internal/dialect"
 )
 
 const (

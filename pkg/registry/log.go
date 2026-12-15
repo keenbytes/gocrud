@@ -6,7 +6,7 @@ import (
 	"log/slog"
 	"reflect"
 
-	"github.com/mikogs/gocrud"
+	"git.miko.gs/gocrud"
 )
 
 // WithLogger returns a copy of the registry that logs with logger instead of slog.Default().
@@ -17,7 +17,7 @@ func (c *CRUD) WithLogger(logger *slog.Logger) *CRUD {
 }
 
 // methodPrefix is the beginning of the names of the methods of the registry in the logs, e.g.
-// github.com/mikogs/gocrud/pkg/registry.CRUD.Save.
+// git.miko.gs/gocrud/pkg/registry.CRUD.Save.
 var methodPrefix = reflect.TypeFor[CRUD]().PkgPath() + ".CRUD."
 
 // methodAttr returns the reg attribute of the logs, with the name of the method of the registry.

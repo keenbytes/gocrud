@@ -6,8 +6,8 @@ The `pkg/registry` package provides a higher-level wrapper around the core CRUD 
 
 ```go
 import (
-    "github.com/mikogs/gocrud"
-    "github.com/mikogs/gocrud/pkg/registry"
+    "git.miko.gs/gocrud"
+    "git.miko.gs/gocrud/pkg/registry"
 )
 
 reg := registry.New(
@@ -276,7 +276,7 @@ op, err := registry.Op("ge")              // returns sqlfilters.OpGreaterOrEqual
 
 The registry logs the errors of its methods with `log/slog`, also when it returns them. An error caused by the request, e.g. a validation error, an invalid filter, an unknown key or a record that is not found, is logged at the debug level, as the caller handles it, e.g. with a `400` or `404` response. Other errors, e.g. of the database, are logged at the error level. The differences that `Migrate` reports are warnings.
 
-The logs have the `reg` attribute with the method, e.g. `github.com/mikogs/gocrud/pkg/registry.CRUD.Save`, and the `err` attribute. They are written with the context of the call, so a handler of `slog` can add e.g. the ID of the trace of a request. The logger is `slog.Default()`, or another one set with `WithLogger`, which returns a copy of the registry:
+The logs have the `reg` attribute with the method, e.g. `git.miko.gs/gocrud/pkg/registry.CRUD.Save`, and the `err` attribute. They are written with the context of the call, so a handler of `slog` can add e.g. the ID of the trace of a request. The logger is `slog.Default()`, or another one set with `WithLogger`, which returns a copy of the registry:
 
 ```go
 reg := registry.New(structs, db, gocrud.Options{Dialect: gocrud.DialectPostgres}).

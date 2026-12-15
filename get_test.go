@@ -7,8 +7,8 @@ import (
 	"reflect"
 	"testing"
 
-	"github.com/mikogs/gocrud/internal/fixtures"
-	"github.com/mikogs/gocrud/pkg/sqlfilters"
+	"git.miko.gs/gocrud/internal/fixtures"
+	"git.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 func testGet(t *testing.T, crud *CRUD) {

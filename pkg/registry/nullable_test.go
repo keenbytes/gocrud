@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mikogs/gocrud"
+	"git.miko.gs/gocrud"
 )
 
 type Task struct {

@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mikogs/gocrud/internal/fixtures"
+	"git.miko.gs/gocrud/internal/fixtures"
 )
 
 type ValidationTestStruct struct {

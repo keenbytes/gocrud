@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mikogs/gocrud/pkg/gocrudtest"
-	"github.com/mikogs/gocrud/pkg/sqlfilters"
+	"git.miko.gs/gocrud/pkg/gocrudtest"
+	"git.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 type Event struct {

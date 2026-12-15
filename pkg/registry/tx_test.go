@@ -5,7 +5,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/mikogs/gocrud/internal/fixtures"
+	"git.miko.gs/gocrud/internal/fixtures"
 )
 
 func TestRunInTx(t *testing.T) {

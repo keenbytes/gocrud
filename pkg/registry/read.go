@@ -4,7 +4,7 @@ import (
 	"context"
 	"log/slog"
 
-	"github.com/mikogs/gocrud"
+	"git.miko.gs/gocrud"
 )
 
 // Read loads the record of key with the ID: a non-negative integer or a decimal string for an ID of type uint64, and a

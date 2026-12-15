@@ -6,8 +6,8 @@ import (
 	"regexp"
 	"sync"
 
-	"github.com/mikogs/gocrud/internal/dialect"
-	"github.com/mikogs/gocrud/internal/sqlbuilder"
+	"git.miko.gs/gocrud/internal/dialect"
+	"git.miko.gs/gocrud/internal/sqlbuilder"
 )
 
 type CRUD struct {

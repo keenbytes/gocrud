@@ -6,10 +6,10 @@ import (
 	"slices"
 	"strings"
 
-	"github.com/mikogs/gocrud/internal/dialect"
-	"github.com/mikogs/gocrud/internal/sqlbuilder/where"
-	"github.com/mikogs/gocrud/internal/structinfo"
-	"github.com/mikogs/gocrud/pkg/sqlfilters"
+	"git.miko.gs/gocrud/internal/dialect"
+	"git.miko.gs/gocrud/internal/sqlbuilder/where"
+	"git.miko.gs/gocrud/internal/structinfo"
+	"git.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 const DefaultTagName = "crud"

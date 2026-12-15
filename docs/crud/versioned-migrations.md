@@ -51,8 +51,8 @@ import (
     "embed"
     "time"
 
-    "github.com/mikogs/gocrud"
-    "github.com/mikogs/gocrud/pkg/registry"
+    "git.miko.gs/gocrud"
+    "git.miko.gs/gocrud/pkg/registry"
 )
 
 // Migrations contains the migration files, which are applied with goose. "all:" embeds the directory also when it
@@ -141,7 +141,7 @@ import (
     "path/filepath"
     "time"
 
-    "github.com/mikogs/gocrud"
+    "git.miko.gs/gocrud"
     _ "modernc.org/sqlite"
 
     notes "example.com/notes"

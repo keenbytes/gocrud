@@ -6,7 +6,7 @@ import (
 	"sort"
 	"testing"
 
-	"github.com/mikogs/gocrud/pkg/sqlfilters"
+	"git.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 func testFilterGroups(t *testing.T, crud *CRUD) {

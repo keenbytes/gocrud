@@ -7,7 +7,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/mikogs/gocrud/internal/sqlbuilder"
+	"git.miko.gs/gocrud/internal/sqlbuilder"
 )
 
 // ErrAliasedColumnsMigrate is returned by Migrate for a struct with aliased column names, which reads from

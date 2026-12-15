@@ -3,7 +3,7 @@ package gocrud
 import (
 	"context"
 
-	"github.com/mikogs/gocrud/internal/sqlbuilder"
+	"git.miko.gs/gocrud/internal/sqlbuilder"
 )
 
 // The functions of this file read the tables of the database, as they are, for PlanMigration and CheckSchema.

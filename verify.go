@@ -7,7 +7,7 @@ import (
 	"reflect"
 	"slices"
 
-	"github.com/mikogs/gocrud/pkg/sqlfilters"
+	"git.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 // ErrVerifyPasswords is matched by the error of VerifyPasswords without passwords, or with a field that is not a

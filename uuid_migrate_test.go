@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/mikogs/gocrud/internal/structinfo"
+	"git.miko.gs/gocrud/internal/structinfo"
 )
 
 type MigAuthor struct {

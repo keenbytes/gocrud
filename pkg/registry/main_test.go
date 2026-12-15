@@ -10,9 +10,9 @@ import (
 
 	_ "github.com/jackc/pgx/v5/stdlib"
 	_ "github.com/lib/pq"
-	"github.com/mikogs/gocrud"
-	"github.com/mikogs/gocrud/internal/fixtures"
-	"github.com/mikogs/gocrud/pkg/gocrudtest"
+	"git.miko.gs/gocrud"
+	"git.miko.gs/gocrud/internal/fixtures"
+	"git.miko.gs/gocrud/pkg/gocrudtest"
 )
 
 var testUser = "testuser"

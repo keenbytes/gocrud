@@ -5,8 +5,8 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/mikogs/gocrud/internal/structinfo"
-	"github.com/mikogs/gocrud/pkg/sqlfilters"
+	"git.miko.gs/gocrud/internal/structinfo"
+	"git.miko.gs/gocrud/pkg/sqlfilters"
 )
 
 type RelCustomer struct {

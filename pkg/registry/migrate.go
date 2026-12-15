@@ -4,7 +4,7 @@ import (
 	"context"
 	"log/slog"
 
-	"github.com/mikogs/gocrud"
+	"git.miko.gs/gocrud"
 )
 
 // Migrate runs gocrud.CRUD.Migrate for every constructor in the registry, in a single transaction, skipping

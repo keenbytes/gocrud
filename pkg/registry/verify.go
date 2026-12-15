@@ -4,7 +4,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/mikogs/gocrud"
+	"git.miko.gs/gocrud"
 )
 
 // VerifyPasswords returns the record of key that matches the filters, e.g. the user with the e-mail of a login, and true
