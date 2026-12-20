@@ -1,7 +1,8 @@
 name: octo-linter
 
-# Checks the workflows and the other files in .github with octo-linter, using the rules in .github/dotgithub.yml.
-# Findings are shown as annotations next to the lines in pull requests.
+# Checks the workflows with actionlint, for errors in the syntax, the expressions and the scripts in run, with
+# shellcheck, and the files in .github with octo-linter, using the rules in .github/dotgithub.yml. Findings of
+# octo-linter are shown as annotations next to the lines in pull requests.
 on:
   push:
     branches: [main]
@@ -19,7 +20,13 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - uses: keenbytes/octo-linter@867be54cdcbb36898ea23af9c86a0af58d19316e # v3.12.0
+      - name: Run actionlint
+        uses: docker://rhysd/actionlint:1.7.12@sha256:b1934ee5f1c509618f2508e6eb47ee0d3520686341fec936f3b79331f9315667
+        with:
+          args: -color
+      - name: Run octo-linter
+        if: ${{ !cancelled() }}
+        uses: keenbytes/octo-linter@867be54cdcbb36898ea23af9c86a0af58d19316e # v3.12.0
         with:
           path: .github
           config: .github/dotgithub.yml
