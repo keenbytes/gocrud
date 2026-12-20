@@ -1,0 +1,26 @@
+name: octo-linter
+
+# Checks the workflows and the other files in .github with octo-linter, using the rules in .github/dotgithub.yml.
+# Findings are shown as annotations next to the lines in pull requests.
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  main:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: keenbytes/octo-linter@867be54cdcbb36898ea23af9c86a0af58d19316e # v3.12.0
+        with:
+          path: .github
+          config: .github/dotgithub.yml
+          fail-on-warnings: "true"
