@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           persist-credentials: false
       - name: Run actionlint
@@ -26,7 +26,7 @@ jobs:
           args: -color
       - name: Run octo-linter
         if: ${{ !cancelled() }}
-        uses: keenbytes/octo-linter@867be54cdcbb36898ea23af9c86a0af58d19316e # v3.12.0
+        uses: keenbytes/octo-linter@6644ae918dc6ddc63524b7e2595eb2f793d13de9 # v3.13.0
         with:
           path: .github
           config: .github/dotgithub.yml
